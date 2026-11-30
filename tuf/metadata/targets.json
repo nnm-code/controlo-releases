@@ -2,19 +2,19 @@
   "signatures": [
     {
       "keyid": "e01bedaf1f3762bd8bd1d54c58fc12bc96e24453e9defe60469eab590dab8c42",
-      "sig": "0cbadb39fa5deab9d21d946a097ecc27e4ac294317b30586bb84bb06b1091278987837d2a8e417d4c79fada7d59190dd1a7fffdebd5ca51571145b2378ae7b00"
+      "sig": "8fffb012ede2765617851a6b73266275a957db63fa22512e7a4225eeaf5e852c9121582e9f9f9d7551a8cf7f64a2b43a386257346051ae896558329f6b139d0e"
     }
   ],
   "signed": {
     "_type": "targets",
     "spec_version": "1.0.31",
-    "version": 20,
-    "expires": "2027-02-25T14:59:21.578Z",
+    "version": 21,
+    "expires": "2027-02-28T08:54:25.064Z",
     "targets": {
       "controlo/release-catalog.json": {
-        "length": 14691,
+        "length": 15508,
         "hashes": {
-          "sha256": "55d3afe9d4a8ac6947962238c31de3b3a10936cfe39b4fbdac87c2cc70826473"
+          "sha256": "bcdd61298f8716902fc7f691bb98b4129beb09e0ddc7a45ab255f55f57eee47f"
         }
       }
     }

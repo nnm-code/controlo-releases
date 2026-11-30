@@ -1,8 +1,35 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-27T14:59:07.836Z",
+  "generatedAt": "2026-11-30T08:53:35.091Z",
   "channel": "stable",
   "releases": [
+    {
+      "component": "desktop-client",
+      "version": "1.0.70",
+      "releaseId": "desktop-client@1.0.70",
+      "buildId": null,
+      "sourceCommit": null,
+      "publishedAt": "2026-11-30T08:53:34.999Z",
+      "channel": "stable",
+      "platform": "windows-x64",
+      "status": "stable",
+      "securityFix": false,
+      "repairBackport": false,
+      "requires": {
+        "serverApi": {},
+        "serverSchema": {},
+        "browserUi": {}
+      },
+      "provides": {
+        "apiContract": null,
+        "schemaVersion": null
+      },
+      "artifact": {
+        "url": "https://github.com/nnm-code/controlo-releases/releases/download/v1.0.70/controlo-setup-1.0.70.exe",
+        "sha256": "8a4635331815a8dce865b8a62a08e19cc78960e4b19b782bd2b113222511bab8",
+        "length": 138210180
+      }
+    },
     {
       "component": "desktop-client",
       "version": "1.0.69",
@@ -12,7 +39,7 @@
       "publishedAt": "2026-11-27T14:59:07.655Z",
       "channel": "stable",
       "platform": "windows-x64",
-      "status": "stable",
+      "status": "pilot",
       "securityFix": false,
       "repairBackport": false,
       "requires": {
